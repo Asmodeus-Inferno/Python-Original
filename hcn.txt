@@ -1,0 +1,6 @@
+
+
+chieu dai:4
+chieu rong:2
+chieu dai:7
+chieu rong:4

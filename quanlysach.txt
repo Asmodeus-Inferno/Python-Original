@@ -1,0 +1,14 @@
+Sach Thu 1 : 
+ma sach: 1
+ten sach: zzz
+nha xuat ban: vn
+so luong: 5
+so da muon: 3
+the loai: cuoi
+Sach Thu 2 : 
+ma sach: 2
+ten sach: aaa
+nha xuat ban: jp
+so luong: 6
+so da muon: 3
+the loai: buon

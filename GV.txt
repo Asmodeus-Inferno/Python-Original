@@ -1,0 +1,10 @@
+ma giang vien: 1
+ten giang vien: tin
+trinh do: tien sy
+tuoi: 20
+tong so tiet giang trong 1 nam: 190
+ma giang vien: 3
+ten giang vien: thanh
+trinh do: thac si
+tuoi: 30
+tong so tiet giang trong 1 nam: 140

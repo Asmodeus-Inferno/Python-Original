@@ -1,0 +1,8 @@
+he so a: 1
+he so b: -4
+he so c: 4
+phuong trinh co dang: 1x^2+-4x+4
+he so a: 1
+he so b: -49
+he so c: -50
+phuong trinh co dang: 1x^2+-49x+-50
